@@ -24,4 +24,4 @@ Utilities: CORS, REST API integration
 
 🚀 Getting Started
 1️⃣ Clone the repository
-git clone [https://github.com/yourusername/FileSharing.git](https://github.com/Alternat1v3/FileSharing.git)
+git clone [https://github.com/Alternat1v3/FileSharing.git](https://github.com/Alternat1v3/FileSharing.git)
